@@ -1,4 +1,4 @@
-#Store Shape - Framed
+Store Shape - Framed
 ```
 store = {
     session: {},
