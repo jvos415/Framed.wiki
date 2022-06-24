@@ -1,3 +1,5 @@
+#Store Shape - Framed
+```
 store = {
     session: {},
     userAlbums: {
@@ -22,3 +24,4 @@ store = {
         },
     allImages: [array of images for the splash page potentially, or all images for a specific album]
 }
+```
