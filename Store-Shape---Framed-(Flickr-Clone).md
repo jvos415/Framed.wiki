@@ -23,6 +23,7 @@ store = {
             },
             optionalOrderedList: []
         },
-    allImages: { normalized images for the roll on the splash page and all images for a specific album (belonging to a user }
+    allImages: { normalized images for the roll on the splash page
+                 and all images for a specific album (belonging to a user }
 }
 ```
