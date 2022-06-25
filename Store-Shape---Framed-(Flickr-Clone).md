@@ -13,15 +13,16 @@ store = {
             },
             optionalOrderedList: []
         },
-    singleImage: { //optional
-            imageData,
+    singleImage: { 
             user: {userData of whoever uploaded image},
+            title: {title of image},
+            description: {description of image}
             comments: {
                 normalizedComments,
                 user: {user who left review}
             },
             optionalOrderedList: []
         },
-    allImages: [array of images for the splash page potentially, or all images for a specific album]
+    allImages: { normalized images for the roll on the splash page and all images for a specific album (belonging to a user }
 }
 ```
