@@ -1,10 +1,10 @@
-# Albums - CRD
+# Comments - CRD
 
 ### CREATE
-- Ability to create a photo albums to hold photos chosen by the user.
+- Ability to add a comment to an image.
 
 ### READ
-- Ability to view each album with user's added photos.
+- Ability to view comments on images.
 
 ### DELETE
-- Ability to delete a specific photo album.
+- Ability to delete a comment if you the user made the comment.
