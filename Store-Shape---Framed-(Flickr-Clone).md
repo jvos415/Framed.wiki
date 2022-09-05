@@ -28,6 +28,13 @@ store = {
     comment,
     createdAt,
     updatedAt
+  },
+  albums: {
+    id,
+    userId,
+    title,
+    createdAt,
+    updatedAt
   }
 }
 ```
