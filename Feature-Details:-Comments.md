@@ -1,4 +1,4 @@
-# Comments - CRD
+# Comments - CRUD
 
 ### CREATE
 - Ability to add a comment to any image.
